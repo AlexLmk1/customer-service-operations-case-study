@@ -1,4 +1,4 @@
-# Customer Service Performance — Operational Analytics Case Study
+# Customer Service Performance - Operational Analytics Case Study
 
 ## Overview
 This repository presents an analytical case study on 12-month customer service performance for a home appliance organization, structured from the perspective of operational service controlling for the Finance Director of Customer Service.
