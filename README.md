@@ -47,11 +47,11 @@ Rather than treating raw operational tables as clean ground truth, this project 
 
 | Executive Overview & CSAT | Driver & Product Breakdown |
 | :---: | :---: |
-| ![Executive Overview](Images/01_executive_overview_kpis.png) | ![Driver Breakdown](Images/02_driver_and_product_breakdown.png) |
+| ![Executive overview showing 894 total cases, product family volume, and monthly cases vs. CSAT trend](Images/01_executive_overview_kpis.png) | ![Case volume by product family and status alongside incident breakdown by category and country](Images/02_driver_and_product_breakdown.png) |
 
 | Cost & Resolution Analysis | Agent & Call Efficiency |
 | :---: | :---: |
-| ![Cost Analysis](Images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](Images/04_call_center_and_agent_efficiency.png) |
+| ![Total service cost of 12.43M EUR, cost tables, and case volume vs. valid cost scatter plot](Images/03_cost_and_resolution_analysis.png) | ![Call efficiency by customer sentiment and handling time by agent experience years](Images/04_call_center_and_agent_efficiency.png) |
 
 ---
 
