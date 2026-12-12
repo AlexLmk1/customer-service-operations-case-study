@@ -47,11 +47,11 @@ Rather than treating raw operational tables as clean ground truth, this project 
 
 | Executive Overview & CSAT | Driver & Product Breakdown |
 | :---: | :---: |
-| ![Executive Overview](images/01_executive_overview_kpis.png) | ![Driver Breakdown](images/02_driver_and_product_breakdown.png) |
+| ![Executive Overview](Images/01_executive_overview_kpis.png) | ![Driver Breakdown](Images/02_driver_and_product_breakdown.png) |
 
 | Cost & Resolution Analysis | Agent & Call Efficiency |
 | :---: | :---: |
-| ![Cost Analysis](images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](images/04_agent_efficiency_and_key_actions.png) |
+| ![Cost Analysis](Images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](Images/04_agent_efficiency_and_key_actions.png) |
 
 ---
 
