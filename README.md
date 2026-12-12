@@ -51,7 +51,7 @@ Rather than treating raw operational tables as clean ground truth, this project 
 
 | Cost & Resolution Analysis | Agent & Call Efficiency |
 | :---: | :---: |
-| ![Cost Analysis](Images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](Images/04_agent_efficiency_and_key_actions.png) |
+| ![Cost Analysis](Images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](Images/04_call_center_and_agent_efficiency.png) |
 
 ---
 
