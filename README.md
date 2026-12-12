@@ -1,4 +1,4 @@
-# 📊 Customer Service Performance — Operational Analytics Case Study
+# 📊 Customer Service Performance - Operational Analytics Case Study
 
 > **Perspective:** Operational Service Controlling for Customer Service Finance Leadership  
 > **Scope:** 12-Month Service Operations, Cost Drivers, Call Center & Spare Parts Analytics  
