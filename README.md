@@ -1,25 +1,60 @@
-# Customer Service Performance - Operational Analytics Case Study
+# 📊 Customer Service Performance — Operational Analytics Case Study
 
-## Overview
-This repository presents an analytical case study on 12-month customer service performance for a home appliance organization, structured from the perspective of operational service controlling for the Finance Director of Customer Service.
+> **Perspective:** Operational Service Controlling for Customer Service Finance Leadership  
+> **Scope:** 12-Month Service Operations, Cost Drivers, Call Center & Spare Parts Analytics  
+> **Tools:** Power BI · Power Query · Python · Executive Presentation
 
-Rather than treating raw operational tables as clean ground truth, the analysis focuses on data quality checks, cost and volume drivers, separating confirmed findings from testable hypotheses, and prioritizing practical next steps within a ~5-hour analytical scope.
+---
 
-## Datasets & Preparation
-- **Appliances & ServiceCases**: Joined service records with appliance attributes, resolution paths, cost, satisfaction, and warranty indicators, checking missing keys, duplicates, and inconsistent categories.
-- **CallCenter & SpareParts**: Linked call interactions and part usage to evaluate phone resolution patterns and disproportionate cost contributors while accounting for incomplete coverage across cases.
-- **Data Dictionary**: Used as a baseline reference while documenting edge cases, unmapped fields, and assumptions transparently.
+## 🎯 Overview
 
-## Key Analytical Angles Addressed
-- **12-Month Performance & Cost Drivers**: Tracking volume and cost trends across appliance families, models, issue categories, countries, and warranty status.
-- **Phone Resolvability**: Identifying common traits of cases resolved over the phone versus those requiring escalation or on-site/workshop handling.
-- **Spare Parts & Repair Impact**: Spotting parts or repair types driving outsized cost relative to case volume.
-- **Recurring Patterns & Hypotheses vs. Facts**: Separating verified data patterns from hypotheses around product defects, call handling, spare parts, or local service workflows that require further validation.
+This repository presents an analytical case study evaluating **12-month customer service performance** for a home appliance organization, structured through an operational controlling lens for the **Finance Director of Customer Service**.
 
-## Deliverables in This Repository
-- `presentation/`: Management deck (5-8 slides) tailored to Customer Service Finance leadership, with charts, key takeaways, limitations, and recommended actions.
-- `dashboard/`: Power BI report (`.pbix`) supporting trend exploration, driver breakdowns, and cost/resolution review.
-- `images/`: Preview snapshots of key views and findings.
+Rather than treating raw operational tables as clean ground truth, this project prioritizes **data hygiene, root-cause cost and volume drivers, clear separation between confirmed patterns and testable hypotheses**, and **practical, high-ROI recommendations** that leadership can act on immediately.
 
-## Limitations & Next Steps
-Because operational logs often contain partial linkage, shifting definitions, and reporting lags, conclusions are framed as actionable priorities and validation checks (such as targeted root-cause reviews with engineering, call center, and local service leads) rather than final verdicts.
+---
+
+## 🗄️ Data Preparation & Governance
+
+* **Appliances & Service Cases:** Consolidated service case records with appliance attributes, resolution paths, service costs, customer satisfaction (`CSAT`), and warranty context—auditing missing keys, duplicates, category inconsistencies, and blank labels (`N/A` / `Unspecified`).
+* **Call Center & Spare Parts:** Connected call interactions, handling times, agent experience, and spare parts consumption (`LeadTimeDays`, quantities, and repair costs) while accounting for partial linkage and coverage gaps across cases.
+* **Anonymization & Data Dictionary:** Standardized naming conventions, anonymized model identifiers (`1K` suffix), and documented edge cases, unmapped fields, and modeling assumptions transparently.
+
+---
+
+## 🔍 Key Analytical Angles
+
+* **📈 12-Month Performance & Cost Drivers:** Tracking case volume, closure rates, CSAT trends, and total service spend across appliance families, models, issue categories, countries, and warranty/case status.
+* **📞 Call Center & Resolution Efficiency:** Evaluating call volume, handling time, customer sentiment, and first-visit resolution patterns to separate routine support from complex or premature closures.
+* **🛠️ Spare Parts & Cost Concentration:** Identifying components and repair categories driving disproportionate costs relative to case volume—highlighting labor vs. spare parts trade-offs and lead-time bottlenecks.
+* **🧪 Facts vs. Testable Hypotheses:** Distinguishing verified data patterns from operational hypotheses (such as seasonal workload spikes, regional failure clusters, or part stock gaps) requiring targeted cross-functional validation.
+
+---
+
+## 📁 Repository Structure
+
+* `presentation/` — Executive management deck tailored to Customer Service Finance leadership, covering KPIs, key charts, takeaways, limitations, and recommended actions.
+* `dashboard/` — Interactive Power BI report (`.pbix`) for exploring trends, product/issue breakdowns, call efficiency, and cost drivers.
+* `images/` — Clean preview snapshots of key dashboard views and analytical findings:
+  * `01_executive_overview_kpis.png`
+  * `02_driver_and_product_breakdown.png`
+  * `03_cost_and_resolution_analysis.png`
+  * `04_agent_efficiency_and_key_actions.png`
+
+---
+
+## 🖼️ Dashboard Highlights
+
+| Executive Overview & CSAT | Driver & Product Breakdown |
+| :---: | :---: |
+| ![Executive Overview](images/01_executive_overview_kpis.png) | ![Driver Breakdown](images/02_driver_and_product_breakdown.png) |
+
+| Cost & Resolution Analysis | Agent & Call Efficiency |
+| :---: | :---: |
+| ![Cost Analysis](images/03_cost_and_resolution_analysis.png) | ![Agent Efficiency](images/04_agent_efficiency_and_key_actions.png) |
+
+---
+
+## ⚠️ Limitations & Next Steps
+
+Operational service logs often contain **partial cross-table linkage, shifting category definitions, and reporting lags**. Accordingly, findings are framed as **prioritized hypotheses and actionable next steps**—such as targeted root-cause reviews with **Engineering, Call Center operations, and Field/Local Service leads**—rather than standalone verdicts.
